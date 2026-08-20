@@ -1,0 +1,2380 @@
+{
+  "samples": 21,
+  "passed": 21,
+  "accuracy": 1.0,
+  "rows": [
+    {
+      "image": "aloe-vera.jpg",
+      "expected": "aloe-vera",
+      "predicted": "aloe-vera",
+      "confidence": 93.89,
+      "pass": true,
+      "top3": [
+        {
+          "label": "aloe-vera",
+          "confidence": 93.89
+        },
+        {
+          "label": "neem",
+          "confidence": 5.0
+        },
+        {
+          "label": "rosemary",
+          "confidence": 0.56
+        }
+      ],
+      "debug": {
+        "input_shape": [
+          1,
+          224,
+          224,
+          3
+        ],
+        "processed_shape": [
+          224,
+          224,
+          3
+        ],
+        "channel_order": "BGR",
+        "feature_count": 91,
+        "raw_model_output": [
+          0.938889,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.005556,
+          0.0,
+          0.05,
+          0.005556,
+          0.0,
+          0.0
+        ],
+        "softmax_probabilities": [
+          0.938889,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.005556,
+          0.0,
+          0.05,
+          0.005556,
+          0.0,
+          0.0
+        ],
+        "class_index_mapping": {
+          "0": "aloe-vera",
+          "1": "amla",
+          "2": "ashwagandha",
+          "3": "betel",
+          "4": "brahmi",
+          "5": "coriander",
+          "6": "curry-leaf",
+          "7": "eucalyptus",
+          "8": "fenugreek",
+          "9": "giloy",
+          "10": "ginger",
+          "11": "gotu-kola",
+          "12": "guava",
+          "13": "hibiscus",
+          "14": "lemongrass",
+          "15": "mint",
+          "16": "moringa",
+          "17": "neem",
+          "18": "rosemary",
+          "19": "tulsi",
+          "20": "turmeric-leaf"
+        },
+        "top3_indices": [
+          0,
+          17,
+          18
+        ],
+        "top_probability": 0.938889,
+        "probability_margin": 0.888889,
+        "rejected_as_uncertain": false
+      }
+    },
+    {
+      "image": "amla.jpg",
+      "expected": "amla",
+      "predicted": "amla",
+      "confidence": 91.67,
+      "pass": true,
+      "top3": [
+        {
+          "label": "amla",
+          "confidence": 91.67
+        },
+        {
+          "label": "hibiscus",
+          "confidence": 1.67
+        },
+        {
+          "label": "turmeric-leaf",
+          "confidence": 1.67
+        }
+      ],
+      "debug": {
+        "input_shape": [
+          1,
+          224,
+          224,
+          3
+        ],
+        "processed_shape": [
+          224,
+          224,
+          3
+        ],
+        "channel_order": "BGR",
+        "feature_count": 91,
+        "raw_model_output": [
+          0.011111,
+          0.916667,
+          0.0,
+          0.0,
+          0.005556,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.005556,
+          0.005556,
+          0.005556,
+          0.016667,
+          0.005556,
+          0.0,
+          0.011111,
+          0.0,
+          0.0,
+          0.0,
+          0.016667
+        ],
+        "softmax_probabilities": [
+          0.011111,
+          0.916667,
+          0.0,
+          0.0,
+          0.005556,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.005556,
+          0.005556,
+          0.005556,
+          0.016667,
+          0.005556,
+          0.0,
+          0.011111,
+          0.0,
+          0.0,
+          0.0,
+          0.016667
+        ],
+        "class_index_mapping": {
+          "0": "aloe-vera",
+          "1": "amla",
+          "2": "ashwagandha",
+          "3": "betel",
+          "4": "brahmi",
+          "5": "coriander",
+          "6": "curry-leaf",
+          "7": "eucalyptus",
+          "8": "fenugreek",
+          "9": "giloy",
+          "10": "ginger",
+          "11": "gotu-kola",
+          "12": "guava",
+          "13": "hibiscus",
+          "14": "lemongrass",
+          "15": "mint",
+          "16": "moringa",
+          "17": "neem",
+          "18": "rosemary",
+          "19": "tulsi",
+          "20": "turmeric-leaf"
+        },
+        "top3_indices": [
+          1,
+          13,
+          20
+        ],
+        "top_probability": 0.916667,
+        "probability_margin": 0.9,
+        "rejected_as_uncertain": false
+      }
+    },
+    {
+      "image": "ashwagandha.jpg",
+      "expected": "ashwagandha",
+      "predicted": "ashwagandha",
+      "confidence": 87.22,
+      "pass": true,
+      "top3": [
+        {
+          "label": "ashwagandha",
+          "confidence": 87.22
+        },
+        {
+          "label": "gotu-kola",
+          "confidence": 2.22
+        },
+        {
+          "label": "ginger",
+          "confidence": 2.22
+        }
+      ],
+      "debug": {
+        "input_shape": [
+          1,
+          224,
+          224,
+          3
+        ],
+        "processed_shape": [
+          224,
+          224,
+          3
+        ],
+        "channel_order": "BGR",
+        "feature_count": 91,
+        "raw_model_output": [
+          0.0,
+          0.0,
+          0.872222,
+          0.005556,
+          0.005556,
+          0.0,
+          0.016667,
+          0.0,
+          0.005556,
+          0.005556,
+          0.022222,
+          0.022222,
+          0.016667,
+          0.022222,
+          0.005556,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "softmax_probabilities": [
+          0.0,
+          0.0,
+          0.872222,
+          0.005556,
+          0.005556,
+          0.0,
+          0.016667,
+          0.0,
+          0.005556,
+          0.005556,
+          0.022222,
+          0.022222,
+          0.016667,
+          0.022222,
+          0.005556,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "class_index_mapping": {
+          "0": "aloe-vera",
+          "1": "amla",
+          "2": "ashwagandha",
+          "3": "betel",
+          "4": "brahmi",
+          "5": "coriander",
+          "6": "curry-leaf",
+          "7": "eucalyptus",
+          "8": "fenugreek",
+          "9": "giloy",
+          "10": "ginger",
+          "11": "gotu-kola",
+          "12": "guava",
+          "13": "hibiscus",
+          "14": "lemongrass",
+          "15": "mint",
+          "16": "moringa",
+          "17": "neem",
+          "18": "rosemary",
+          "19": "tulsi",
+          "20": "turmeric-leaf"
+        },
+        "top3_indices": [
+          2,
+          11,
+          10
+        ],
+        "top_probability": 0.872222,
+        "probability_margin": 0.85,
+        "rejected_as_uncertain": false
+      }
+    },
+    {
+      "image": "betel.jpg",
+      "expected": "betel",
+      "predicted": "betel",
+      "confidence": 63.89,
+      "pass": true,
+      "top3": [
+        {
+          "label": "betel",
+          "confidence": 63.89
+        },
+        {
+          "label": "curry-leaf",
+          "confidence": 22.22
+        },
+        {
+          "label": "turmeric-leaf",
+          "confidence": 3.89
+        }
+      ],
+      "debug": {
+        "input_shape": [
+          1,
+          224,
+          224,
+          3
+        ],
+        "processed_shape": [
+          224,
+          224,
+          3
+        ],
+        "channel_order": "BGR",
+        "feature_count": 91,
+        "raw_model_output": [
+          0.0,
+          0.0,
+          0.005556,
+          0.638889,
+          0.0,
+          0.0,
+          0.222222,
+          0.0,
+          0.016667,
+          0.0,
+          0.005556,
+          0.005556,
+          0.033333,
+          0.016667,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.016667,
+          0.0,
+          0.038889
+        ],
+        "softmax_probabilities": [
+          0.0,
+          0.0,
+          0.005556,
+          0.638889,
+          0.0,
+          0.0,
+          0.222222,
+          0.0,
+          0.016667,
+          0.0,
+          0.005556,
+          0.005556,
+          0.033333,
+          0.016667,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.016667,
+          0.0,
+          0.038889
+        ],
+        "class_index_mapping": {
+          "0": "aloe-vera",
+          "1": "amla",
+          "2": "ashwagandha",
+          "3": "betel",
+          "4": "brahmi",
+          "5": "coriander",
+          "6": "curry-leaf",
+          "7": "eucalyptus",
+          "8": "fenugreek",
+          "9": "giloy",
+          "10": "ginger",
+          "11": "gotu-kola",
+          "12": "guava",
+          "13": "hibiscus",
+          "14": "lemongrass",
+          "15": "mint",
+          "16": "moringa",
+          "17": "neem",
+          "18": "rosemary",
+          "19": "tulsi",
+          "20": "turmeric-leaf"
+        },
+        "top3_indices": [
+          3,
+          6,
+          20
+        ],
+        "top_probability": 0.638889,
+        "probability_margin": 0.416667,
+        "rejected_as_uncertain": false
+      }
+    },
+    {
+      "image": "brahmi.jpg",
+      "expected": "brahmi",
+      "predicted": "brahmi",
+      "confidence": 73.89,
+      "pass": true,
+      "top3": [
+        {
+          "label": "brahmi",
+          "confidence": 73.89
+        },
+        {
+          "label": "aloe-vera",
+          "confidence": 11.67
+        },
+        {
+          "label": "moringa",
+          "confidence": 3.33
+        }
+      ],
+      "debug": {
+        "input_shape": [
+          1,
+          224,
+          224,
+          3
+        ],
+        "processed_shape": [
+          224,
+          224,
+          3
+        ],
+        "channel_order": "BGR",
+        "feature_count": 91,
+        "raw_model_output": [
+          0.116667,
+          0.022222,
+          0.0,
+          0.016667,
+          0.738889,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.011111,
+          0.022222,
+          0.011111,
+          0.011111,
+          0.0,
+          0.033333,
+          0.016667,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "softmax_probabilities": [
+          0.116667,
+          0.022222,
+          0.0,
+          0.016667,
+          0.738889,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.011111,
+          0.022222,
+          0.011111,
+          0.011111,
+          0.0,
+          0.033333,
+          0.016667,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "class_index_mapping": {
+          "0": "aloe-vera",
+          "1": "amla",
+          "2": "ashwagandha",
+          "3": "betel",
+          "4": "brahmi",
+          "5": "coriander",
+          "6": "curry-leaf",
+          "7": "eucalyptus",
+          "8": "fenugreek",
+          "9": "giloy",
+          "10": "ginger",
+          "11": "gotu-kola",
+          "12": "guava",
+          "13": "hibiscus",
+          "14": "lemongrass",
+          "15": "mint",
+          "16": "moringa",
+          "17": "neem",
+          "18": "rosemary",
+          "19": "tulsi",
+          "20": "turmeric-leaf"
+        },
+        "top3_indices": [
+          4,
+          0,
+          16
+        ],
+        "top_probability": 0.738889,
+        "probability_margin": 0.622222,
+        "rejected_as_uncertain": false
+      }
+    },
+    {
+      "image": "coriander.jpg",
+      "expected": "coriander",
+      "predicted": "coriander",
+      "confidence": 83.33,
+      "pass": true,
+      "top3": [
+        {
+          "label": "coriander",
+          "confidence": 83.33
+        },
+        {
+          "label": "fenugreek",
+          "confidence": 5.0
+        },
+        {
+          "label": "guava",
+          "confidence": 2.78
+        }
+      ],
+      "debug": {
+        "input_shape": [
+          1,
+          224,
+          224,
+          3
+        ],
+        "processed_shape": [
+          224,
+          224,
+          3
+        ],
+        "channel_order": "BGR",
+        "feature_count": 91,
+        "raw_model_output": [
+          0.0,
+          0.0,
+          0.005556,
+          0.005556,
+          0.0,
+          0.833333,
+          0.016667,
+          0.022222,
+          0.05,
+          0.0,
+          0.0,
+          0.011111,
+          0.027778,
+          0.005556,
+          0.0,
+          0.0,
+          0.0,
+          0.005556,
+          0.0,
+          0.011111,
+          0.005556
+        ],
+        "softmax_probabilities": [
+          0.0,
+          0.0,
+          0.005556,
+          0.005556,
+          0.0,
+          0.833333,
+          0.016667,
+          0.022222,
+          0.05,
+          0.0,
+          0.0,
+          0.011111,
+          0.027778,
+          0.005556,
+          0.0,
+          0.0,
+          0.0,
+          0.005556,
+          0.0,
+          0.011111,
+          0.005556
+        ],
+        "class_index_mapping": {
+          "0": "aloe-vera",
+          "1": "amla",
+          "2": "ashwagandha",
+          "3": "betel",
+          "4": "brahmi",
+          "5": "coriander",
+          "6": "curry-leaf",
+          "7": "eucalyptus",
+          "8": "fenugreek",
+          "9": "giloy",
+          "10": "ginger",
+          "11": "gotu-kola",
+          "12": "guava",
+          "13": "hibiscus",
+          "14": "lemongrass",
+          "15": "mint",
+          "16": "moringa",
+          "17": "neem",
+          "18": "rosemary",
+          "19": "tulsi",
+          "20": "turmeric-leaf"
+        },
+        "top3_indices": [
+          5,
+          8,
+          12
+        ],
+        "top_probability": 0.833333,
+        "probability_margin": 0.783333,
+        "rejected_as_uncertain": false
+      }
+    },
+    {
+      "image": "curry-leaf.jpg",
+      "expected": "curry-leaf",
+      "predicted": "curry-leaf",
+      "confidence": 85.56,
+      "pass": true,
+      "top3": [
+        {
+          "label": "curry-leaf",
+          "confidence": 85.56
+        },
+        {
+          "label": "mint",
+          "confidence": 2.78
+        },
+        {
+          "label": "fenugreek",
+          "confidence": 2.78
+        }
+      ],
+      "debug": {
+        "input_shape": [
+          1,
+          224,
+          224,
+          3
+        ],
+        "processed_shape": [
+          224,
+          224,
+          3
+        ],
+        "channel_order": "BGR",
+        "feature_count": 91,
+        "raw_model_output": [
+          0.0,
+          0.0,
+          0.0,
+          0.016667,
+          0.0,
+          0.0,
+          0.855556,
+          0.016667,
+          0.027778,
+          0.0,
+          0.0,
+          0.011111,
+          0.016667,
+          0.0,
+          0.0,
+          0.027778,
+          0.0,
+          0.0,
+          0.022222,
+          0.0,
+          0.005556
+        ],
+        "softmax_probabilities": [
+          0.0,
+          0.0,
+          0.0,
+          0.016667,
+          0.0,
+          0.0,
+          0.855556,
+          0.016667,
+          0.027778,
+          0.0,
+          0.0,
+          0.011111,
+          0.016667,
+          0.0,
+          0.0,
+          0.027778,
+          0.0,
+          0.0,
+          0.022222,
+          0.0,
+          0.005556
+        ],
+        "class_index_mapping": {
+          "0": "aloe-vera",
+          "1": "amla",
+          "2": "ashwagandha",
+          "3": "betel",
+          "4": "brahmi",
+          "5": "coriander",
+          "6": "curry-leaf",
+          "7": "eucalyptus",
+          "8": "fenugreek",
+          "9": "giloy",
+          "10": "ginger",
+          "11": "gotu-kola",
+          "12": "guava",
+          "13": "hibiscus",
+          "14": "lemongrass",
+          "15": "mint",
+          "16": "moringa",
+          "17": "neem",
+          "18": "rosemary",
+          "19": "tulsi",
+          "20": "turmeric-leaf"
+        },
+        "top3_indices": [
+          6,
+          15,
+          8
+        ],
+        "top_probability": 0.855556,
+        "probability_margin": 0.827778,
+        "rejected_as_uncertain": false
+      }
+    },
+    {
+      "image": "eucalyptus.jpg",
+      "expected": "eucalyptus",
+      "predicted": "eucalyptus",
+      "confidence": 95.0,
+      "pass": true,
+      "top3": [
+        {
+          "label": "eucalyptus",
+          "confidence": 95.0
+        },
+        {
+          "label": "tulsi",
+          "confidence": 1.67
+        },
+        {
+          "label": "mint",
+          "confidence": 1.11
+        }
+      ],
+      "debug": {
+        "input_shape": [
+          1,
+          224,
+          224,
+          3
+        ],
+        "processed_shape": [
+          224,
+          224,
+          3
+        ],
+        "channel_order": "BGR",
+        "feature_count": 91,
+        "raw_model_output": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.005556,
+          0.011111,
+          0.95,
+          0.0,
+          0.0,
+          0.005556,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.011111,
+          0.0,
+          0.0,
+          0.0,
+          0.016667,
+          0.0
+        ],
+        "softmax_probabilities": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.005556,
+          0.011111,
+          0.95,
+          0.0,
+          0.0,
+          0.005556,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.011111,
+          0.0,
+          0.0,
+          0.0,
+          0.016667,
+          0.0
+        ],
+        "class_index_mapping": {
+          "0": "aloe-vera",
+          "1": "amla",
+          "2": "ashwagandha",
+          "3": "betel",
+          "4": "brahmi",
+          "5": "coriander",
+          "6": "curry-leaf",
+          "7": "eucalyptus",
+          "8": "fenugreek",
+          "9": "giloy",
+          "10": "ginger",
+          "11": "gotu-kola",
+          "12": "guava",
+          "13": "hibiscus",
+          "14": "lemongrass",
+          "15": "mint",
+          "16": "moringa",
+          "17": "neem",
+          "18": "rosemary",
+          "19": "tulsi",
+          "20": "turmeric-leaf"
+        },
+        "top3_indices": [
+          7,
+          19,
+          15
+        ],
+        "top_probability": 0.95,
+        "probability_margin": 0.933333,
+        "rejected_as_uncertain": false
+      }
+    },
+    {
+      "image": "fenugreek.jpg",
+      "expected": "fenugreek",
+      "predicted": "fenugreek",
+      "confidence": 95.56,
+      "pass": true,
+      "top3": [
+        {
+          "label": "fenugreek",
+          "confidence": 95.56
+        },
+        {
+          "label": "turmeric-leaf",
+          "confidence": 2.22
+        },
+        {
+          "label": "aloe-vera",
+          "confidence": 1.11
+        }
+      ],
+      "debug": {
+        "input_shape": [
+          1,
+          224,
+          224,
+          3
+        ],
+        "processed_shape": [
+          224,
+          224,
+          3
+        ],
+        "channel_order": "BGR",
+        "feature_count": 91,
+        "raw_model_output": [
+          0.011111,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.005556,
+          0.955556,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.005556,
+          0.022222
+        ],
+        "softmax_probabilities": [
+          0.011111,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.005556,
+          0.955556,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.005556,
+          0.022222
+        ],
+        "class_index_mapping": {
+          "0": "aloe-vera",
+          "1": "amla",
+          "2": "ashwagandha",
+          "3": "betel",
+          "4": "brahmi",
+          "5": "coriander",
+          "6": "curry-leaf",
+          "7": "eucalyptus",
+          "8": "fenugreek",
+          "9": "giloy",
+          "10": "ginger",
+          "11": "gotu-kola",
+          "12": "guava",
+          "13": "hibiscus",
+          "14": "lemongrass",
+          "15": "mint",
+          "16": "moringa",
+          "17": "neem",
+          "18": "rosemary",
+          "19": "tulsi",
+          "20": "turmeric-leaf"
+        },
+        "top3_indices": [
+          8,
+          20,
+          0
+        ],
+        "top_probability": 0.955556,
+        "probability_margin": 0.933333,
+        "rejected_as_uncertain": false
+      }
+    },
+    {
+      "image": "giloy.jpg",
+      "expected": "giloy",
+      "predicted": "giloy",
+      "confidence": 95.0,
+      "pass": true,
+      "top3": [
+        {
+          "label": "giloy",
+          "confidence": 95.0
+        },
+        {
+          "label": "neem",
+          "confidence": 1.11
+        },
+        {
+          "label": "moringa",
+          "confidence": 1.11
+        }
+      ],
+      "debug": {
+        "input_shape": [
+          1,
+          224,
+          224,
+          3
+        ],
+        "processed_shape": [
+          224,
+          224,
+          3
+        ],
+        "channel_order": "BGR",
+        "feature_count": 91,
+        "raw_model_output": [
+          0.0,
+          0.005556,
+          0.0,
+          0.005556,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.95,
+          0.0,
+          0.0,
+          0.0,
+          0.005556,
+          0.005556,
+          0.0,
+          0.011111,
+          0.011111,
+          0.005556,
+          0.0,
+          0.0
+        ],
+        "softmax_probabilities": [
+          0.0,
+          0.005556,
+          0.0,
+          0.005556,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.95,
+          0.0,
+          0.0,
+          0.0,
+          0.005556,
+          0.005556,
+          0.0,
+          0.011111,
+          0.011111,
+          0.005556,
+          0.0,
+          0.0
+        ],
+        "class_index_mapping": {
+          "0": "aloe-vera",
+          "1": "amla",
+          "2": "ashwagandha",
+          "3": "betel",
+          "4": "brahmi",
+          "5": "coriander",
+          "6": "curry-leaf",
+          "7": "eucalyptus",
+          "8": "fenugreek",
+          "9": "giloy",
+          "10": "ginger",
+          "11": "gotu-kola",
+          "12": "guava",
+          "13": "hibiscus",
+          "14": "lemongrass",
+          "15": "mint",
+          "16": "moringa",
+          "17": "neem",
+          "18": "rosemary",
+          "19": "tulsi",
+          "20": "turmeric-leaf"
+        },
+        "top3_indices": [
+          9,
+          17,
+          16
+        ],
+        "top_probability": 0.95,
+        "probability_margin": 0.938889,
+        "rejected_as_uncertain": false
+      }
+    },
+    {
+      "image": "ginger.jpg",
+      "expected": "ginger",
+      "predicted": "ginger",
+      "confidence": 93.89,
+      "pass": true,
+      "top3": [
+        {
+          "label": "ginger",
+          "confidence": 93.89
+        },
+        {
+          "label": "mint",
+          "confidence": 2.22
+        },
+        {
+          "label": "tulsi",
+          "confidence": 2.22
+        }
+      ],
+      "debug": {
+        "input_shape": [
+          1,
+          224,
+          224,
+          3
+        ],
+        "processed_shape": [
+          224,
+          224,
+          3
+        ],
+        "channel_order": "BGR",
+        "feature_count": 91,
+        "raw_model_output": [
+          0.0,
+          0.0,
+          0.005556,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.938889,
+          0.005556,
+          0.0,
+          0.005556,
+          0.0,
+          0.022222,
+          0.0,
+          0.0,
+          0.0,
+          0.022222,
+          0.0
+        ],
+        "softmax_probabilities": [
+          0.0,
+          0.0,
+          0.005556,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.938889,
+          0.005556,
+          0.0,
+          0.005556,
+          0.0,
+          0.022222,
+          0.0,
+          0.0,
+          0.0,
+          0.022222,
+          0.0
+        ],
+        "class_index_mapping": {
+          "0": "aloe-vera",
+          "1": "amla",
+          "2": "ashwagandha",
+          "3": "betel",
+          "4": "brahmi",
+          "5": "coriander",
+          "6": "curry-leaf",
+          "7": "eucalyptus",
+          "8": "fenugreek",
+          "9": "giloy",
+          "10": "ginger",
+          "11": "gotu-kola",
+          "12": "guava",
+          "13": "hibiscus",
+          "14": "lemongrass",
+          "15": "mint",
+          "16": "moringa",
+          "17": "neem",
+          "18": "rosemary",
+          "19": "tulsi",
+          "20": "turmeric-leaf"
+        },
+        "top3_indices": [
+          10,
+          15,
+          19
+        ],
+        "top_probability": 0.938889,
+        "probability_margin": 0.916667,
+        "rejected_as_uncertain": false
+      }
+    },
+    {
+      "image": "gotu-kola.jpg",
+      "expected": "gotu-kola",
+      "predicted": "gotu-kola",
+      "confidence": 72.78,
+      "pass": true,
+      "top3": [
+        {
+          "label": "gotu-kola",
+          "confidence": 72.78
+        },
+        {
+          "label": "lemongrass",
+          "confidence": 7.78
+        },
+        {
+          "label": "brahmi",
+          "confidence": 4.44
+        }
+      ],
+      "debug": {
+        "input_shape": [
+          1,
+          224,
+          224,
+          3
+        ],
+        "processed_shape": [
+          224,
+          224,
+          3
+        ],
+        "channel_order": "BGR",
+        "feature_count": 91,
+        "raw_model_output": [
+          0.016667,
+          0.011111,
+          0.005556,
+          0.016667,
+          0.044444,
+          0.0,
+          0.005556,
+          0.0,
+          0.0,
+          0.0,
+          0.005556,
+          0.727778,
+          0.033333,
+          0.022222,
+          0.077778,
+          0.005556,
+          0.0,
+          0.011111,
+          0.0,
+          0.011111,
+          0.005556
+        ],
+        "softmax_probabilities": [
+          0.016667,
+          0.011111,
+          0.005556,
+          0.016667,
+          0.044444,
+          0.0,
+          0.005556,
+          0.0,
+          0.0,
+          0.0,
+          0.005556,
+          0.727778,
+          0.033333,
+          0.022222,
+          0.077778,
+          0.005556,
+          0.0,
+          0.011111,
+          0.0,
+          0.011111,
+          0.005556
+        ],
+        "class_index_mapping": {
+          "0": "aloe-vera",
+          "1": "amla",
+          "2": "ashwagandha",
+          "3": "betel",
+          "4": "brahmi",
+          "5": "coriander",
+          "6": "curry-leaf",
+          "7": "eucalyptus",
+          "8": "fenugreek",
+          "9": "giloy",
+          "10": "ginger",
+          "11": "gotu-kola",
+          "12": "guava",
+          "13": "hibiscus",
+          "14": "lemongrass",
+          "15": "mint",
+          "16": "moringa",
+          "17": "neem",
+          "18": "rosemary",
+          "19": "tulsi",
+          "20": "turmeric-leaf"
+        },
+        "top3_indices": [
+          11,
+          14,
+          4
+        ],
+        "top_probability": 0.727778,
+        "probability_margin": 0.65,
+        "rejected_as_uncertain": false
+      }
+    },
+    {
+      "image": "guava.jpg",
+      "expected": "guava",
+      "predicted": "guava",
+      "confidence": 85.56,
+      "pass": true,
+      "top3": [
+        {
+          "label": "guava",
+          "confidence": 85.56
+        },
+        {
+          "label": "brahmi",
+          "confidence": 3.89
+        },
+        {
+          "label": "coriander",
+          "confidence": 2.78
+        }
+      ],
+      "debug": {
+        "input_shape": [
+          1,
+          224,
+          224,
+          3
+        ],
+        "processed_shape": [
+          224,
+          224,
+          3
+        ],
+        "channel_order": "BGR",
+        "feature_count": 91,
+        "raw_model_output": [
+          0.0,
+          0.0,
+          0.016667,
+          0.005556,
+          0.038889,
+          0.027778,
+          0.011111,
+          0.005556,
+          0.0,
+          0.0,
+          0.005556,
+          0.011111,
+          0.855556,
+          0.0,
+          0.005556,
+          0.011111,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.005556
+        ],
+        "softmax_probabilities": [
+          0.0,
+          0.0,
+          0.016667,
+          0.005556,
+          0.038889,
+          0.027778,
+          0.011111,
+          0.005556,
+          0.0,
+          0.0,
+          0.005556,
+          0.011111,
+          0.855556,
+          0.0,
+          0.005556,
+          0.011111,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.005556
+        ],
+        "class_index_mapping": {
+          "0": "aloe-vera",
+          "1": "amla",
+          "2": "ashwagandha",
+          "3": "betel",
+          "4": "brahmi",
+          "5": "coriander",
+          "6": "curry-leaf",
+          "7": "eucalyptus",
+          "8": "fenugreek",
+          "9": "giloy",
+          "10": "ginger",
+          "11": "gotu-kola",
+          "12": "guava",
+          "13": "hibiscus",
+          "14": "lemongrass",
+          "15": "mint",
+          "16": "moringa",
+          "17": "neem",
+          "18": "rosemary",
+          "19": "tulsi",
+          "20": "turmeric-leaf"
+        },
+        "top3_indices": [
+          12,
+          4,
+          5
+        ],
+        "top_probability": 0.855556,
+        "probability_margin": 0.816667,
+        "rejected_as_uncertain": false
+      }
+    },
+    {
+      "image": "hibiscus.jpg",
+      "expected": "hibiscus",
+      "predicted": "hibiscus",
+      "confidence": 93.33,
+      "pass": true,
+      "top3": [
+        {
+          "label": "hibiscus",
+          "confidence": 93.33
+        },
+        {
+          "label": "ashwagandha",
+          "confidence": 1.67
+        },
+        {
+          "label": "neem",
+          "confidence": 1.11
+        }
+      ],
+      "debug": {
+        "input_shape": [
+          1,
+          224,
+          224,
+          3
+        ],
+        "processed_shape": [
+          224,
+          224,
+          3
+        ],
+        "channel_order": "BGR",
+        "feature_count": 91,
+        "raw_model_output": [
+          0.0,
+          0.005556,
+          0.016667,
+          0.005556,
+          0.005556,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.005556,
+          0.005556,
+          0.0,
+          0.933333,
+          0.0,
+          0.0,
+          0.005556,
+          0.011111,
+          0.0,
+          0.0,
+          0.005556
+        ],
+        "softmax_probabilities": [
+          0.0,
+          0.005556,
+          0.016667,
+          0.005556,
+          0.005556,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.005556,
+          0.005556,
+          0.0,
+          0.933333,
+          0.0,
+          0.0,
+          0.005556,
+          0.011111,
+          0.0,
+          0.0,
+          0.005556
+        ],
+        "class_index_mapping": {
+          "0": "aloe-vera",
+          "1": "amla",
+          "2": "ashwagandha",
+          "3": "betel",
+          "4": "brahmi",
+          "5": "coriander",
+          "6": "curry-leaf",
+          "7": "eucalyptus",
+          "8": "fenugreek",
+          "9": "giloy",
+          "10": "ginger",
+          "11": "gotu-kola",
+          "12": "guava",
+          "13": "hibiscus",
+          "14": "lemongrass",
+          "15": "mint",
+          "16": "moringa",
+          "17": "neem",
+          "18": "rosemary",
+          "19": "tulsi",
+          "20": "turmeric-leaf"
+        },
+        "top3_indices": [
+          13,
+          2,
+          17
+        ],
+        "top_probability": 0.933333,
+        "probability_margin": 0.916667,
+        "rejected_as_uncertain": false
+      }
+    },
+    {
+      "image": "lemongrass.jpg",
+      "expected": "lemongrass",
+      "predicted": "lemongrass",
+      "confidence": 91.11,
+      "pass": true,
+      "top3": [
+        {
+          "label": "lemongrass",
+          "confidence": 91.11
+        },
+        {
+          "label": "gotu-kola",
+          "confidence": 3.89
+        },
+        {
+          "label": "neem",
+          "confidence": 1.67
+        }
+      ],
+      "debug": {
+        "input_shape": [
+          1,
+          224,
+          224,
+          3
+        ],
+        "processed_shape": [
+          224,
+          224,
+          3
+        ],
+        "channel_order": "BGR",
+        "feature_count": 91,
+        "raw_model_output": [
+          0.005556,
+          0.005556,
+          0.0,
+          0.0,
+          0.005556,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.005556,
+          0.0,
+          0.038889,
+          0.005556,
+          0.005556,
+          0.911111,
+          0.0,
+          0.0,
+          0.016667,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "softmax_probabilities": [
+          0.005556,
+          0.005556,
+          0.0,
+          0.0,
+          0.005556,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.005556,
+          0.0,
+          0.038889,
+          0.005556,
+          0.005556,
+          0.911111,
+          0.0,
+          0.0,
+          0.016667,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "class_index_mapping": {
+          "0": "aloe-vera",
+          "1": "amla",
+          "2": "ashwagandha",
+          "3": "betel",
+          "4": "brahmi",
+          "5": "coriander",
+          "6": "curry-leaf",
+          "7": "eucalyptus",
+          "8": "fenugreek",
+          "9": "giloy",
+          "10": "ginger",
+          "11": "gotu-kola",
+          "12": "guava",
+          "13": "hibiscus",
+          "14": "lemongrass",
+          "15": "mint",
+          "16": "moringa",
+          "17": "neem",
+          "18": "rosemary",
+          "19": "tulsi",
+          "20": "turmeric-leaf"
+        },
+        "top3_indices": [
+          14,
+          11,
+          17
+        ],
+        "top_probability": 0.911111,
+        "probability_margin": 0.872222,
+        "rejected_as_uncertain": false
+      }
+    },
+    {
+      "image": "mint.jpg",
+      "expected": "mint",
+      "predicted": "mint",
+      "confidence": 95.0,
+      "pass": true,
+      "top3": [
+        {
+          "label": "mint",
+          "confidence": 95.0
+        },
+        {
+          "label": "aloe-vera",
+          "confidence": 2.22
+        },
+        {
+          "label": "curry-leaf",
+          "confidence": 1.11
+        }
+      ],
+      "debug": {
+        "input_shape": [
+          1,
+          224,
+          224,
+          3
+        ],
+        "processed_shape": [
+          224,
+          224,
+          3
+        ],
+        "channel_order": "BGR",
+        "feature_count": 91,
+        "raw_model_output": [
+          0.022222,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.011111,
+          0.0,
+          0.0,
+          0.0,
+          0.005556,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.95,
+          0.0,
+          0.0,
+          0.0,
+          0.011111,
+          0.0
+        ],
+        "softmax_probabilities": [
+          0.022222,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.011111,
+          0.0,
+          0.0,
+          0.0,
+          0.005556,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.95,
+          0.0,
+          0.0,
+          0.0,
+          0.011111,
+          0.0
+        ],
+        "class_index_mapping": {
+          "0": "aloe-vera",
+          "1": "amla",
+          "2": "ashwagandha",
+          "3": "betel",
+          "4": "brahmi",
+          "5": "coriander",
+          "6": "curry-leaf",
+          "7": "eucalyptus",
+          "8": "fenugreek",
+          "9": "giloy",
+          "10": "ginger",
+          "11": "gotu-kola",
+          "12": "guava",
+          "13": "hibiscus",
+          "14": "lemongrass",
+          "15": "mint",
+          "16": "moringa",
+          "17": "neem",
+          "18": "rosemary",
+          "19": "tulsi",
+          "20": "turmeric-leaf"
+        },
+        "top3_indices": [
+          15,
+          0,
+          6
+        ],
+        "top_probability": 0.95,
+        "probability_margin": 0.927778,
+        "rejected_as_uncertain": false
+      }
+    },
+    {
+      "image": "moringa.jpg",
+      "expected": "moringa",
+      "predicted": "moringa",
+      "confidence": 92.22,
+      "pass": true,
+      "top3": [
+        {
+          "label": "moringa",
+          "confidence": 92.22
+        },
+        {
+          "label": "neem",
+          "confidence": 1.67
+        },
+        {
+          "label": "rosemary",
+          "confidence": 1.67
+        }
+      ],
+      "debug": {
+        "input_shape": [
+          1,
+          224,
+          224,
+          3
+        ],
+        "processed_shape": [
+          224,
+          224,
+          3
+        ],
+        "channel_order": "BGR",
+        "feature_count": 91,
+        "raw_model_output": [
+          0.005556,
+          0.011111,
+          0.0,
+          0.005556,
+          0.0,
+          0.0,
+          0.0,
+          0.005556,
+          0.011111,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.005556,
+          0.0,
+          0.0,
+          0.922222,
+          0.016667,
+          0.016667,
+          0.0,
+          0.0
+        ],
+        "softmax_probabilities": [
+          0.005556,
+          0.011111,
+          0.0,
+          0.005556,
+          0.0,
+          0.0,
+          0.0,
+          0.005556,
+          0.011111,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.005556,
+          0.0,
+          0.0,
+          0.922222,
+          0.016667,
+          0.016667,
+          0.0,
+          0.0
+        ],
+        "class_index_mapping": {
+          "0": "aloe-vera",
+          "1": "amla",
+          "2": "ashwagandha",
+          "3": "betel",
+          "4": "brahmi",
+          "5": "coriander",
+          "6": "curry-leaf",
+          "7": "eucalyptus",
+          "8": "fenugreek",
+          "9": "giloy",
+          "10": "ginger",
+          "11": "gotu-kola",
+          "12": "guava",
+          "13": "hibiscus",
+          "14": "lemongrass",
+          "15": "mint",
+          "16": "moringa",
+          "17": "neem",
+          "18": "rosemary",
+          "19": "tulsi",
+          "20": "turmeric-leaf"
+        },
+        "top3_indices": [
+          16,
+          17,
+          18
+        ],
+        "top_probability": 0.922222,
+        "probability_margin": 0.905556,
+        "rejected_as_uncertain": false
+      }
+    },
+    {
+      "image": "neem.jpg",
+      "expected": "neem",
+      "predicted": "neem",
+      "confidence": 94.44,
+      "pass": true,
+      "top3": [
+        {
+          "label": "neem",
+          "confidence": 94.44
+        },
+        {
+          "label": "aloe-vera",
+          "confidence": 1.67
+        },
+        {
+          "label": "moringa",
+          "confidence": 1.11
+        }
+      ],
+      "debug": {
+        "input_shape": [
+          1,
+          224,
+          224,
+          3
+        ],
+        "processed_shape": [
+          224,
+          224,
+          3
+        ],
+        "channel_order": "BGR",
+        "feature_count": 91,
+        "raw_model_output": [
+          0.016667,
+          0.0,
+          0.0,
+          0.0,
+          0.011111,
+          0.0,
+          0.0,
+          0.005556,
+          0.0,
+          0.0,
+          0.005556,
+          0.0,
+          0.0,
+          0.0,
+          0.005556,
+          0.0,
+          0.011111,
+          0.944444,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "softmax_probabilities": [
+          0.016667,
+          0.0,
+          0.0,
+          0.0,
+          0.011111,
+          0.0,
+          0.0,
+          0.005556,
+          0.0,
+          0.0,
+          0.005556,
+          0.0,
+          0.0,
+          0.0,
+          0.005556,
+          0.0,
+          0.011111,
+          0.944444,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "class_index_mapping": {
+          "0": "aloe-vera",
+          "1": "amla",
+          "2": "ashwagandha",
+          "3": "betel",
+          "4": "brahmi",
+          "5": "coriander",
+          "6": "curry-leaf",
+          "7": "eucalyptus",
+          "8": "fenugreek",
+          "9": "giloy",
+          "10": "ginger",
+          "11": "gotu-kola",
+          "12": "guava",
+          "13": "hibiscus",
+          "14": "lemongrass",
+          "15": "mint",
+          "16": "moringa",
+          "17": "neem",
+          "18": "rosemary",
+          "19": "tulsi",
+          "20": "turmeric-leaf"
+        },
+        "top3_indices": [
+          17,
+          0,
+          16
+        ],
+        "top_probability": 0.944444,
+        "probability_margin": 0.927778,
+        "rejected_as_uncertain": false
+      }
+    },
+    {
+      "image": "rosemary.jpg",
+      "expected": "rosemary",
+      "predicted": "rosemary",
+      "confidence": 95.56,
+      "pass": true,
+      "top3": [
+        {
+          "label": "rosemary",
+          "confidence": 95.56
+        },
+        {
+          "label": "moringa",
+          "confidence": 0.56
+        },
+        {
+          "label": "tulsi",
+          "confidence": 0.56
+        }
+      ],
+      "debug": {
+        "input_shape": [
+          1,
+          224,
+          224,
+          3
+        ],
+        "processed_shape": [
+          224,
+          224,
+          3
+        ],
+        "channel_order": "BGR",
+        "feature_count": 91,
+        "raw_model_output": [
+          0.005556,
+          0.0,
+          0.0,
+          0.005556,
+          0.0,
+          0.005556,
+          0.005556,
+          0.005556,
+          0.005556,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.005556,
+          0.0,
+          0.955556,
+          0.005556,
+          0.0
+        ],
+        "softmax_probabilities": [
+          0.005556,
+          0.0,
+          0.0,
+          0.005556,
+          0.0,
+          0.005556,
+          0.005556,
+          0.005556,
+          0.005556,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.005556,
+          0.0,
+          0.955556,
+          0.005556,
+          0.0
+        ],
+        "class_index_mapping": {
+          "0": "aloe-vera",
+          "1": "amla",
+          "2": "ashwagandha",
+          "3": "betel",
+          "4": "brahmi",
+          "5": "coriander",
+          "6": "curry-leaf",
+          "7": "eucalyptus",
+          "8": "fenugreek",
+          "9": "giloy",
+          "10": "ginger",
+          "11": "gotu-kola",
+          "12": "guava",
+          "13": "hibiscus",
+          "14": "lemongrass",
+          "15": "mint",
+          "16": "moringa",
+          "17": "neem",
+          "18": "rosemary",
+          "19": "tulsi",
+          "20": "turmeric-leaf"
+        },
+        "top3_indices": [
+          18,
+          16,
+          19
+        ],
+        "top_probability": 0.955556,
+        "probability_margin": 0.95,
+        "rejected_as_uncertain": false
+      }
+    },
+    {
+      "image": "tulsi.jpg",
+      "expected": "tulsi",
+      "predicted": "tulsi",
+      "confidence": 76.9,
+      "pass": true,
+      "top3": [
+        {
+          "label": "tulsi",
+          "confidence": 76.9
+        },
+        {
+          "label": "eucalyptus",
+          "confidence": 6.54
+        },
+        {
+          "label": "rosemary",
+          "confidence": 3.92
+        }
+      ],
+      "debug": {
+        "input_shape": [
+          1,
+          224,
+          224,
+          3
+        ],
+        "processed_shape": [
+          224,
+          224,
+          3
+        ],
+        "channel_order": "BGR",
+        "feature_count": 91,
+        "raw_model_output": [
+          0.022222,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.011111,
+          0.083333,
+          0.022222,
+          0.005556,
+          0.0,
+          0.038889,
+          0.0,
+          0.0,
+          0.005556,
+          0.044444,
+          0.005556,
+          0.005556,
+          0.05,
+          0.705556,
+          0.0
+        ],
+        "softmax_probabilities": [
+          0.017437,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.008718,
+          0.065388,
+          0.017437,
+          0.004359,
+          0.0,
+          0.030514,
+          0.0,
+          0.0,
+          0.004359,
+          0.034874,
+          0.004359,
+          0.004359,
+          0.039233,
+          0.768963,
+          0.0
+        ],
+        "class_index_mapping": {
+          "0": "aloe-vera",
+          "1": "amla",
+          "2": "ashwagandha",
+          "3": "betel",
+          "4": "brahmi",
+          "5": "coriander",
+          "6": "curry-leaf",
+          "7": "eucalyptus",
+          "8": "fenugreek",
+          "9": "giloy",
+          "10": "ginger",
+          "11": "gotu-kola",
+          "12": "guava",
+          "13": "hibiscus",
+          "14": "lemongrass",
+          "15": "mint",
+          "16": "moringa",
+          "17": "neem",
+          "18": "rosemary",
+          "19": "tulsi",
+          "20": "turmeric-leaf"
+        },
+        "top3_indices": [
+          19,
+          7,
+          18
+        ],
+        "top_probability": 0.768963,
+        "probability_margin": 0.703575,
+        "rejected_as_uncertain": false
+      }
+    },
+    {
+      "image": "turmeric-leaf.jpg",
+      "expected": "turmeric-leaf",
+      "predicted": "turmeric-leaf",
+      "confidence": 97.22,
+      "pass": true,
+      "top3": [
+        {
+          "label": "turmeric-leaf",
+          "confidence": 97.22
+        },
+        {
+          "label": "fenugreek",
+          "confidence": 1.11
+        },
+        {
+          "label": "curry-leaf",
+          "confidence": 0.56
+        }
+      ],
+      "debug": {
+        "input_shape": [
+          1,
+          224,
+          224,
+          3
+        ],
+        "processed_shape": [
+          224,
+          224,
+          3
+        ],
+        "channel_order": "BGR",
+        "feature_count": 91,
+        "raw_model_output": [
+          0.0,
+          0.0,
+          0.0,
+          0.005556,
+          0.0,
+          0.0,
+          0.005556,
+          0.0,
+          0.011111,
+          0.0,
+          0.005556,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.972222
+        ],
+        "softmax_probabilities": [
+          0.0,
+          0.0,
+          0.0,
+          0.005556,
+          0.0,
+          0.0,
+          0.005556,
+          0.0,
+          0.011111,
+          0.0,
+          0.005556,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.972222
+        ],
+        "class_index_mapping": {
+          "0": "aloe-vera",
+          "1": "amla",
+          "2": "ashwagandha",
+          "3": "betel",
+          "4": "brahmi",
+          "5": "coriander",
+          "6": "curry-leaf",
+          "7": "eucalyptus",
+          "8": "fenugreek",
+          "9": "giloy",
+          "10": "ginger",
+          "11": "gotu-kola",
+          "12": "guava",
+          "13": "hibiscus",
+          "14": "lemongrass",
+          "15": "mint",
+          "16": "moringa",
+          "17": "neem",
+          "18": "rosemary",
+          "19": "tulsi",
+          "20": "turmeric-leaf"
+        },
+        "top3_indices": [
+          20,
+          8,
+          6
+        ],
+        "top_probability": 0.972222,
+        "probability_margin": 0.961111,
+        "rejected_as_uncertain": false
+      }
+    }
+  ]
+}

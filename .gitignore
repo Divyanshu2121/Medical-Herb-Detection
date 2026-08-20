@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+backend/herbvision.db
+backend/media/
+frontend/node_modules/
+frontend/dist/
+.pytest_cache/
+pytest-cache-files-*/
+.env
