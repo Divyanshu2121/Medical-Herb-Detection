@@ -3,6 +3,14 @@ import logging
 import os
 from contextlib import asynccontextmanager
 from pathlib import Path
+
+# Vercel functions have constrained, short-lived containers. Limiting BLAS
+# worker creation prevents NumPy/scikit-learn from spawning a large thread
+# pool during cold start, which can otherwise terminate the function before
+# FastAPI handles the request.
+for _name in ("OPENBLAS_NUM_THREADS", "OMP_NUM_THREADS", "MKL_NUM_THREADS", "NUMEXPR_NUM_THREADS"):
+    os.environ.setdefault(_name, "1")
+
 from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
