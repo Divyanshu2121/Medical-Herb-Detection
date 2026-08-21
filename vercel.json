@@ -8,7 +8,8 @@
     "backend": {
       "root": "backend/",
       "framework": "fastapi",
-      "entrypoint": "main:app"
+      "entrypoint": "main:app",
+      "includeFiles": ["models/**", "public/samples/**"]
     }
   },
   "rewrites": [
