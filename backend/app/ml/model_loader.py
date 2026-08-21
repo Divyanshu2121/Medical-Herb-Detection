@@ -5,8 +5,12 @@ import joblib
 import cv2
 import numpy as np
 
-ROOT = Path(__file__).resolve().parents[3]
-MODEL_DIR = ROOT / "backend" / "models"
+REPOSITORY_ROOT = Path(__file__).resolve().parents[3]
+SERVICE_ROOT = Path(__file__).resolve().parents[2]
+MODEL_DIR = REPOSITORY_ROOT / "backend" / "models"
+if not MODEL_DIR.exists():
+    # Vercel Services builds the backend with backend/ as its service root.
+    MODEL_DIR = SERVICE_ROOT / "models"
 
 class ModelManager:
     def __init__(self):
