@@ -1,6 +1,7 @@
 from __future__ import annotations
 import io, time, uuid
 import logging
+import os
 from pathlib import Path
 import cv2
 import numpy as np
@@ -19,7 +20,7 @@ from .report import create_report
 router=APIRouter(prefix="/api",tags=["prediction"])
 logger = logging.getLogger("herbvision.predict")
 ROOT=Path(__file__).resolve().parents[3]
-MEDIA=ROOT/"backend"/"media"; MEDIA.mkdir(parents=True,exist_ok=True)
+MEDIA=(Path("/tmp/herbvision")/"media") if os.getenv("VERCEL") else ROOT/"backend"/"media"; MEDIA.mkdir(parents=True,exist_ok=True)
 ALLOWED={"image/jpeg","image/png","image/webp"}
 MAX_BYTES=10*1024*1024
 

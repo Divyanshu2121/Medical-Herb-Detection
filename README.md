@@ -46,6 +46,16 @@ Then run `npm install && npm run dev` inside `frontend/`.
 docker compose up --build
 ```
 
+### Vercel deployment
+
+This repository includes a root `vercel.json` for Vercel Services. It deploys the Vite frontend and FastAPI backend together under one domain, routing `/api/*` and `/media/*` to the backend service and all other paths to the frontend.
+
+1. Import `Divyanshu2121/Medical-Herb-Detection` into Vercel.
+2. Set the project Framework preset to **Services** in Project Settings → Build and Deployment.
+3. Keep the Root Directory as `.` and deploy. Do not set `frontend` or `backend` as the project root when using the root `vercel.json`.
+
+The backend uses `/tmp` for its SQLite file and generated media on Vercel because serverless filesystems are ephemeral. For persistent history, uploads, and PDF reports in production, connect an external database and object-storage provider.
+
 ## Architecture
 
 ```text

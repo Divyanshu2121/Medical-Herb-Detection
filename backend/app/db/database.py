@@ -1,9 +1,10 @@
 from pathlib import Path
+import os
 from sqlalchemy import create_engine, inspect, text
 from sqlalchemy.orm import DeclarativeBase, sessionmaker
 
 ROOT = Path(__file__).resolve().parents[3]
-DB_PATH = ROOT / "backend" / "herbvision.db"
+DB_PATH = Path("/tmp/herbvision.db") if os.getenv("VERCEL") else ROOT / "backend" / "herbvision.db"
 DATABASE_URL = f"sqlite:///{DB_PATH.as_posix()}"
 
 engine = create_engine(DATABASE_URL, connect_args={"check_same_thread": False})

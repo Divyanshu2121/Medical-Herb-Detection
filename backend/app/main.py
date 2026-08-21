@@ -1,5 +1,6 @@
 from __future__ import annotations
 import logging
+import os
 from contextlib import asynccontextmanager
 from pathlib import Path
 from fastapi import FastAPI, Request
@@ -14,8 +15,10 @@ from .ml.model_loader import manager
 logging.basicConfig(level=logging.INFO,format="%(asctime)s %(levelname)s %(message)s")
 log=logging.getLogger("herbvision")
 ROOT=Path(__file__).resolve().parents[2]
-MEDIA=ROOT/"backend"/"media"; MEDIA.mkdir(parents=True,exist_ok=True)
-SAMPLES=ROOT/"data"/"samples"; SAMPLES.mkdir(parents=True,exist_ok=True)
+RUNTIME_ROOT=Path("/tmp/herbvision") if os.getenv("VERCEL") else ROOT/"backend"
+MEDIA=RUNTIME_ROOT/"media"; MEDIA.mkdir(parents=True,exist_ok=True)
+SAMPLES=ROOT/"data"/"samples"
+if not SAMPLES.exists(): SAMPLES=Path(__file__).resolve().parents[1]/"public"/"samples"
 
 @asynccontextmanager
 async def lifespan(app:FastAPI):
@@ -26,7 +29,7 @@ async def lifespan(app:FastAPI):
     yield
 
 app=FastAPI(title="HerbVision AI API",version="1.0.0",description="Medicinal leaf identification with explainable computer vision.",lifespan=lifespan)
-app.add_middleware(CORSMiddleware,allow_origins=["http://localhost:5173","http://127.0.0.1:5173"],allow_credentials=True,allow_methods=["*"],allow_headers=["*"])
+app.add_middleware(CORSMiddleware,allow_origins=["*"],allow_credentials=False,allow_methods=["*"],allow_headers=["*"])
 app.mount("/media",StaticFiles(directory=MEDIA),name="media")
 app.mount("/samples",StaticFiles(directory=SAMPLES),name="samples")
 app.include_router(predict.router); app.include_router(herbs.router); app.include_router(history.router)
